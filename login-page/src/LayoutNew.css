@@ -1,0 +1,75 @@
+/* Modern Responsive Layout with Enhanced Footer */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  background: linear-gradient(180deg, rgba(19,34,56,0.35), rgba(13,27,42,0.6));
+}
+
+.footer {
+  background: linear-gradient(135deg, #0f1e33 0%, #0b1626 100%);
+  color: var(--color-text);
+  padding: 2.5rem 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-focus);
+}
+
+.footer p {
+  font-size: 0.95rem;
+  margin: 0;
+  padding: 0.45rem 0;
+  letter-spacing: 0.4px;
+  color: var(--color-text-muted);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--color-text);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+
+  .footer-links {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+}

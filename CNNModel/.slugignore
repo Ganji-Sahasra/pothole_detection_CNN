@@ -1,0 +1,37 @@
+# Exclude everything except model, app, and config for Heroku
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb
+*.md
+test_*
+temp*
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.csv
+venv/
+.env
+.DS_Store
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.egg-info/
+tempCodeRunnerFile.py
+ANN.py
+ANNa.py
+CNN.py
+CNNs.py
+# Keep: AppF.py, requirements.txt, Procfile, runtime.txt, *.pth models
+__pycache__/
+*.pyc
+.DS_Store
+test_image.jpg
+tempCodeRunnerFile.py
+ANN.py
+ANNa.py
+CNN.py
+CNNs.py
